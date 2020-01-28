@@ -9,4 +9,4 @@ Ostatnim i najważniejszym krokiem jest przesłanie mi Waszych projektów. Zrobi
 
 ![](https://github.com/rperzyna/umcsZ4/blob/master/2.PNG)
 
-**3. Jesteście wolni :)**
+**3. Upewnijcie się, że wszystko umieściliście prawidłowo (możecie mnie zawołać). Jeśli wszystko jest ok to jesteście wolni :)**
