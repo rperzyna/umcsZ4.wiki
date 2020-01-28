@@ -11,7 +11,7 @@ https://developers.arcgis.com/javascript/latest/guide/select-a-basemap/
 
 Po dodaniu - zakomentować w script.js wszystkie mapy (map1,map2,map3) oprócz WebMap (map4). Mamy widget do zmiany map podkładowych.
 
-![](https://github.com/rperzyna/umcsZ4/blob/master/3c.PNG)
+![](https://github.com/rperzyna/umcsZ4/blob/master/3b.PNG)
 
 ***
 
@@ -27,7 +27,7 @@ layers: [layer]
 ```
 jest trochę inaczej niż w przykładzie
 
-![](https://github.com/rperzyna/umcsZ4/blob/master/3b.PNG)
+![](https://github.com/rperzyna/umcsZ4/blob/master/3c.PNG)
 
 ***
 
