@@ -1,1 +1,1 @@
-Welcome to the umcsZ4 wiki!
+Kontakt: rperzyna@esri.pl
